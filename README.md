@@ -1,2 +1,2 @@
 # Kamus.Gorontalo.Arab3
-Kamus Sepuluh Ribu Kata Bahasa Gorontalo Indonesia Arab   
+Sepuluh Ribu Kata Bahasa Gorontalo Indonesia Arab   
